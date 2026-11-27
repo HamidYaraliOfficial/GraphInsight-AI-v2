@@ -1,0 +1,76 @@
+2026-11-27 11:18:42,759 ERROR [graphinsight.app] Page error
+Traceback (most recent call last):
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\app.py", line 65, in main
+    PAGES[st.session_state.page][1]()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\dashboard\data_explorer.py", line 51, in render
+    d2.download_button("⬇️ Excel (کامل)", build_excel(p), f"{p.name}.xlsx",
+                                          ^^^^^^^^^^^^^^
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\exporters\excel_exporter.py", line 370, in build_excel
+    wb.close()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\workbook.py", line 387, in close
+    self._store_workbook()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\workbook.py", line 803, in _store_workbook
+    xml_files = packager._create_package()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\packager.py", line 144, in _create_package
+    self._write_chart_files()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\packager.py", line 228, in _write_chart_files
+    raise EmptyChartSeries(
+xlsxwriter.exceptions.EmptyChartSeries: Chart1 must contain at least one data series. See chart.add_series().
+2026-11-27 11:18:50,615 ERROR [graphinsight.app] Page error
+Traceback (most recent call last):
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\app.py", line 65, in main
+    PAGES[st.session_state.page][1]()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\dashboard\data_explorer.py", line 51, in render
+    d2.download_button("⬇️ Excel (کامل)", build_excel(p), f"{p.name}.xlsx",
+                                          ^^^^^^^^^^^^^^
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\exporters\excel_exporter.py", line 370, in build_excel
+    wb.close()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\workbook.py", line 387, in close
+    self._store_workbook()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\workbook.py", line 803, in _store_workbook
+    xml_files = packager._create_package()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\packager.py", line 144, in _create_package
+    self._write_chart_files()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\packager.py", line 228, in _write_chart_files
+    raise EmptyChartSeries(
+xlsxwriter.exceptions.EmptyChartSeries: Chart1 must contain at least one data series. See chart.add_series().
+2026-11-27 11:19:21,646 ERROR [graphinsight.app] Page error
+Traceback (most recent call last):
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\app.py", line 65, in main
+    PAGES[st.session_state.page][1]()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\dashboard\data_explorer.py", line 51, in render
+    d2.download_button("⬇️ Excel (کامل)", build_excel(p), f"{p.name}.xlsx",
+                                          ^^^^^^^^^^^^^^
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\exporters\excel_exporter.py", line 370, in build_excel
+    wb.close()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\workbook.py", line 387, in close
+    self._store_workbook()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\workbook.py", line 803, in _store_workbook
+    xml_files = packager._create_package()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\packager.py", line 144, in _create_package
+    self._write_chart_files()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\packager.py", line 228, in _write_chart_files
+    raise EmptyChartSeries(
+xlsxwriter.exceptions.EmptyChartSeries: Chart1 must contain at least one data series. See chart.add_series().
+2026-11-27 11:19:22,709 ERROR [graphinsight.app] Page error
+Traceback (most recent call last):
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\app.py", line 65, in main
+    PAGES[st.session_state.page][1]()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\dashboard\data_explorer.py", line 51, in render
+    d2.download_button("⬇️ Excel (کامل)", build_excel(p), f"{p.name}.xlsx",
+                                          ^^^^^^^^^^^^^^
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\exporters\excel_exporter.py", line 370, in build_excel
+    wb.close()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\workbook.py", line 387, in close
+    self._store_workbook()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\workbook.py", line 803, in _store_workbook
+    xml_files = packager._create_package()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\packager.py", line 144, in _create_package
+    self._write_chart_files()
+  File "G:\New folder (7)\ScholarBot\New folder\GraphInsight-AI\venv\Lib\site-packages\xlsxwriter\packager.py", line 228, in _write_chart_files
+    raise EmptyChartSeries(
+xlsxwriter.exceptions.EmptyChartSeries: Chart1 must contain at least one data series. See chart.add_series().
